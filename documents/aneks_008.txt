@@ -1,0 +1,13 @@
+Dokument: aneks_008
+Typ: aneks do umowy
+Data: 2024-06-20
+Strona: 1
+
+Aneks do umowy serwisowej rozszerza zakres projektu Alfa o monitoring VPN i dodatkowy przeglad firewalla.
+Acme Sp. z o.o. pozostaje zamawiajacym, a Nowak Data Services wykonawca.
+Dokument podpisali Jan Kowalski oraz Anna Nowak.
+
+Strona: 2
+
+Aneks nie obejmuje wymiany routera R-17. Sprzet zostaje w aktualnej konfiguracji do kolejnego kwartalu.
+Miejscem realizacji pozostaje serwerownia w Poznaniu przy ulicy Glogowskiej.

@@ -1,0 +1,13 @@
+Dokument: protokol_odbioru_002
+Typ: protokol odbioru
+Data: 2024-04-02
+Strona: 1
+
+Protokol odbioru prac dla projektu Alfa sporzadzono w Poznaniu.
+Komisja odnotowala udzial Jana Kowalskiego, Anny Nowak oraz Piotra Zielinskiego.
+Wykonawca Nowak Data Services przekazal raport z testow zasilania awaryjnego.
+
+Strona: 2
+
+Acme Sp. z o.o. zaakceptowala pierwszy etap prac, ale zglosila uwagi do dokumentacji.
+Piotr Zielinski zobowiazal sie uzupelnic opis konfiguracji routerow do 2024-04-09.

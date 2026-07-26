@@ -1,0 +1,15 @@
+Dokument: umowa_001
+Typ: umowa serwisowa
+Data: 2024-03-14
+Strona: 1
+
+Acme Sp. z o.o. zawarla umowe serwisowa z firma Nowak Data Services.
+Ze strony Acme dokument podpisal Jan Kowalski, kierownik projektu Alfa.
+Ze strony wykonawcy kontakt techniczny prowadzi Anna Nowak.
+Umowa dotyczy utrzymania serwerowni w Poznaniu przy ulicy Glogowskiej.
+
+Strona: 2
+
+W zalaczniku opisano harmonogram przegladow kwartalnych oraz procedury zglaszania awarii.
+W sprawach krytycznych Anna Nowak kontaktuje sie bezposrednio z Janem Kowalskim.
+Dokument nie potwierdza zatrudnienia Jana Kowalskiego w Nowak Data Services.

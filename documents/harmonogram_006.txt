@@ -1,0 +1,13 @@
+Dokument: harmonogram_006
+Typ: harmonogram prac
+Data: 2024-06-10
+Strona: 1
+
+Harmonogram projektu Alfa obejmuje wymiane zasilacza UPS, test routera R-17 oraz przeglad firewalla.
+Acme Sp. z o.o. zatwierdzila okno serwisowe na 2024-06-18.
+Za koordynacje po stronie klienta odpowiada Jan Kowalski.
+
+Strona: 2
+
+Nowak Data Services deleguje Anne Nowak do komunikacji z klientem.
+Piotr Zielinski ma przygotowac liste kontrolna dla serwerowni w Poznaniu.

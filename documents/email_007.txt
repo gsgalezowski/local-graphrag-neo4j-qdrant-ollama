@@ -1,0 +1,13 @@
+Dokument: email_007
+Typ: korespondencja
+Data: 2024-06-12
+Strona: 1
+
+Temat: projekt Alfa - potwierdzenie terminu
+Jan Kowalski potwierdza, ze Acme Sp. z o.o. akceptuje prace przy routerze R-17.
+Anna Nowak prosi o dostep do dokumentacji firewalla oraz planu adresacji VPN.
+
+Strona: 2
+
+W korespondencji nie ma informacji o zmianie zakresu umowy.
+Ustalono jedynie, ze testy odbeda sie w Poznaniu po godzinie 22:00.

@@ -1,0 +1,12 @@
+Dokument: raport_serwisowy_004
+Typ: raport serwisowy
+Data: 2024-06-03
+Strona: 1
+
+Raport serwisowy opisuje wymiane zasilacza UPS w serwerowni Acme Sp. z o.o.
+Prace wykonala firma Nowak Data Services. Technik Piotr Zielinski potwierdzil test obciazeniowy.
+Miejsce prac: Poznan, ulica Glogowska.
+
+Strona: 2
+
+Raport nie wspomina Jana Kowalskiego. Dokument zawiera tylko podpis Anny Nowak oraz numer zgloszenia SRV-2024-118.

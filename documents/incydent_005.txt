@@ -1,0 +1,13 @@
+Dokument: incydent_005
+Typ: raport incydentu
+Data: 2024-05-21
+Strona: 1
+
+Raport opisuje awarie routera brzegowego R-17 w serwerowni Acme Sp. z o.o. w Poznaniu.
+Incydent INC-2024-077 wystapil w projekcie Alfa po nocnej aktualizacji konfiguracji.
+Anna Nowak przyjela zgloszenie, a Piotr Zielinski wykonal restart uslugi VPN.
+
+Strona: 2
+
+Jan Kowalski poprosil o potwierdzenie, czy awaria miala zwiazek z przegladem UPS.
+Nowak Data Services wskazala, ze bezposrednia przyczyna byla bledna regola firewalla.
